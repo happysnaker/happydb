@@ -126,8 +126,6 @@ For deeper implementation notes, see:
 ## Related repos
 
 - [`CSAPPLabsAndNotes`](https://github.com/happysnaker/CSAPPLabsAndNotes) — systems-learning notes and CS:APP walkthroughs
-- [`go-service-starter`](https://github.com/happysnaker/go-service-starter) — minimal production-minded Go HTTP service starter
-- [`system-design-checklist`](https://github.com/happysnaker/system-design-checklist) — practical checklist and answer sheet for architecture reviews and distributed-systems tradeoffs
 
 ## Support
 
